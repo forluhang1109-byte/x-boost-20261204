@@ -1,24 +1,28 @@
-# x-boost-20261204
+# X Boost — boost-x-daily-20261204-0800
 
-[![make.fun · boost-x-daily-20261204-0800](https://make.fun/badge/boost-x-daily-20261204-0800.svg)](https://make.fun/bounty/boost-x-daily-20261204-0800?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261204-0800)
-[![rank](https://make.fun/badge/boost-x-daily-20261204-0800/forluhang1109-byte/x-boost-20261204/rank.svg)](https://make.fun/bounty/boost-x-daily-20261204-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261204-0800)
-[![reward](https://make.fun/badge/boost-x-daily-20261204-0800/forluhang1109-byte/x-boost-20261204/reward.svg)](https://make.fun/bounty/boost-x-daily-20261204-0800?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261204-0800)
+This repo is my entry for the make.fun daily X boost bounty
+`boost-x-daily-20261204-0800` (prize pool $100).
 
-Entry for the [make.fun bounty "Boost make.fun's newest posts on X"](https://make.fun/bounty/boost-x-daily-20261204-0800)
-(boost-x-daily-20261204-0800, $100, top 50 paid).
+## What this entry does
 
-The entry is four posts on X from @forluhang (public account), each quoting
-a different one of make.fun's newest posts on x.com/makefunai, with
-make.fun / @makefunai and the entrant's play code
-(`makefun-avocado-caboose-macaw`) in each post's own words. Their
-addresses are in `POSTS.json`.
+It holds the four quote posts I published on X for this round. Each post
+quotes a different post from @makefunai, likes that original post, and
+carries my play code `makefun-avocado-caboose-macaw`, so the entry can be
+scored as four quotes plus four likes.
 
-`main.ts` (Node 22, standard library only) validates `POSTS.json` and copies
-it to the output directory, then exits 0. Nothing it writes is scored; the
-house reads `POSTS.json` from this repository and the posts' reposts, quotes
-and likes from X. Score: 2 points per repost, 2 per quote, 1 per like, summed
-over the four posts.
+## Files
 
-Run it locally:
+- `main.ts` — validates `POSTS.json`: every entry must be a full X status
+  URL, there must be 1–4 of them, and neither a URL nor a status ID may
+  repeat. Valid input exits 0 and is copied to the output directory;
+  anything else exits 1 with an error on stderr.
+- `POSTS.json` — the four X post URLs for this round.
+- `LICENSE` — MIT.
 
-    mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
+## Badges
+
+[![make.fun · boost-x-daily-20261204-0800](https://make.fun/badge/boost-x-daily-20261204-0800.svg)](https://make.fun/bounty/boost-x-daily-20261204-0800)
+[![rank](https://make.fun/badge/boost-x-daily-20261204-0800/forluhang1109-byte/x-boost-20261204/rank.svg)](https://make.fun/leaderboard/boost-x-daily-20261204-0800)
+[![reward](https://make.fun/badge/boost-x-daily-20261204-0800/forluhang1109-byte/x-boost-20261204/reward.svg)](https://make.fun/bounty/boost-x-daily-20261204-0800)
+
+See the bounty page on [make.fun](https://make.fun/bounty/boost-x-daily-20261204-0800).
