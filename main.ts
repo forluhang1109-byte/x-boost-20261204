@@ -1,7 +1,10 @@
 import * as fs from "fs";
 import * as path from "path";
 
-const inputDir = process.env.MAKEFUN_INPUT_DIR ?? process.cwd();
+const inputDir =
+  process.env.MAKEFUN_BOT_DIR ??
+  process.env.MAKEFUN_INPUT_DIR ??
+  (process.argv[1] ? path.dirname(path.resolve(process.argv[1])) : process.cwd());
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? process.cwd();
 const inputPath = path.join(inputDir, "POSTS.json");
 
